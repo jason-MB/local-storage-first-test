@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    background-color: #1e1e2e21;
+    display: flex;
+    justify-content: center;
+}
+
+.containt{
+    background-color: #fff;
+    padding: 2rem 4rem;
+    margin-top: 1rem;
+    border-radius: 7px ;
+}
+.containt h1{
+    font-size: 1.8rem;
+    margin: 0.5rem 0 1rem 0;
+    text-align: center;
+    color: rgb(41, 76, 203);
+}
+.containt form{
+}
+.containt form input{
+    padding: 0.7rem;
+    gap: 8px;
+    border: 1px solid #1e1e2e92;
+    border-radius: 10px;
+    text-indent: 0;
+    width: 20rem;
+}
+.containt form button{
+    padding: 0.6rem 1rem;
+    border-radius: 5px;
+    background-color: rgb(41, 76, 203);
+    border: 1px solid rgb(41, 76, 203);
+    color: #f4f4f4;
+    cursor: pointer;
+}
+.containt p{
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    margin-left: 0.5rem;
+}
+
+ul{
+    width: 100%;
+    list-style: none;
+    padding: 0;
+}
+
+ul li{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 5px;
+    scroll-margin-bottom: 10px;
+    box-shadow: 0 2px 4px #1e1e2e92;
+    cursor: pointer;
+}
+
+ul li:hover{
+    box-shadow: 0 2px 2px #1e1e2e92;
+}
+#tasks li button{
+    background-color: red;
+    padding: 0.4rem;
+    border: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+    text-decoration: none;
+}
+#tasks li.selected span{
+    text-decoration: line-through;
+    color: #1e1e2eaf;
+
+}
+

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="containt">
+        <h1>Gérez vôtre quotidien</h1>
+        <form id="form-tache">
+            <input type="text" id="inputTask" placeholder="Ajoutez une tâche" required>
+            <button onclick="addTask()">Ajouter</button>
+        </form>
+        <p class="compt">0 tâche(s) restante(s)</p>
+        <ul id="tasks"></ul>
+    </div>
+</body>
+</html>
